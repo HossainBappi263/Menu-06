@@ -1,0 +1,43 @@
+/* All common css start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1230px;
+    margin: 0 auto;
+}
+ul li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+/* All common css end */
+/* headerpart start */
+.headerPart{
+    padding: 30px 0;
+    background-color: rgb(71, 114, 255);
+
+}
+/* headerpart end */
+.menu ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 25px;
+}
+.menu ul li a{
+    color: beige;
+    font-size: 25px;
+    text-transform:uppercase;
+    letter-spacing: 3px;
+    transition: .1s;
+     font-family: "Inter", sans-serif;
+     font-weight:bold;
+     font-style: italic;
+}
+.menu ul li a:hover{
+    background: turquoise;
+}
